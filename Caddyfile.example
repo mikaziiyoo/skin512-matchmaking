@@ -1,0 +1,4 @@
+# Replace signal.example.com with a DNS name pointed at your VPS.
+signal.example.com {
+    reverse_proxy 127.0.0.1:8787
+}
